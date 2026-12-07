@@ -1,0 +1,581 @@
+{
+  "source_sha256": "fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6",
+  "run_1_stdout": "(62897, 36048, 58330, 57.31)",
+  "run_2_stdout": "(62897, 36048, 58330, 57.31)",
+  "replay_verified": true,
+  "independent_csv_verified": true,
+  "metrics": {
+    "all_orders": 65752,
+    "line_count": 180519,
+    "order_rows_sha256": "dbb03fa44aaf9817445ae33ee16ac6ef8a053fd62fe476c14d9749cca12f959b",
+    "exceptions": 0,
+    "status_cross_tab": [
+      [
+        "CANCELED",
+        "Shipping canceled",
+        1367
+      ],
+      [
+        "CLOSED",
+        "Advance shipping",
+        1777
+      ],
+      [
+        "CLOSED",
+        "Late delivery",
+        4112
+      ],
+      [
+        "CLOSED",
+        "Shipping on time",
+        1360
+      ],
+      [
+        "COMPLETE",
+        "Advance shipping",
+        5174
+      ],
+      [
+        "COMPLETE",
+        "Late delivery",
+        12521
+      ],
+      [
+        "COMPLETE",
+        "Shipping on time",
+        4021
+      ],
+      [
+        "ON_HOLD",
+        "Advance shipping",
+        858
+      ],
+      [
+        "ON_HOLD",
+        "Late delivery",
+        2045
+      ],
+      [
+        "ON_HOLD",
+        "Shipping on time",
+        721
+      ],
+      [
+        "PAYMENT_REVIEW",
+        "Advance shipping",
+        159
+      ],
+      [
+        "PAYMENT_REVIEW",
+        "Late delivery",
+        405
+      ],
+      [
+        "PAYMENT_REVIEW",
+        "Shipping on time",
+        140
+      ],
+      [
+        "PENDING",
+        "Advance shipping",
+        1797
+      ],
+      [
+        "PENDING",
+        "Late delivery",
+        4215
+      ],
+      [
+        "PENDING",
+        "Shipping on time",
+        1309
+      ],
+      [
+        "PENDING_PAYMENT",
+        "Advance shipping",
+        3421
+      ],
+      [
+        "PENDING_PAYMENT",
+        "Late delivery",
+        8256
+      ],
+      [
+        "PENDING_PAYMENT",
+        "Shipping on time",
+        2705
+      ],
+      [
+        "PROCESSING",
+        "Advance shipping",
+        1941
+      ],
+      [
+        "PROCESSING",
+        "Late delivery",
+        4494
+      ],
+      [
+        "PROCESSING",
+        "Shipping on time",
+        1466
+      ],
+      [
+        "SUSPECTED_FRAUD",
+        "Shipping canceled",
+        1488
+      ]
+    ],
+    "eligible": [
+      62897,
+      36048,
+      58330,
+      57.3127,
+      1.6181
+    ],
+    "by_mode": [
+      [
+        "First Class",
+        9602,
+        9602,
+        9602,
+        100.0,
+        1.0
+      ],
+      [
+        "Same Day",
+        3407,
+        1648,
+        1648,
+        48.371,
+        1.0
+      ],
+      [
+        "Second Class",
+        12256,
+        9803,
+        24548,
+        79.9853,
+        2.5041
+      ],
+      [
+        "Standard Class",
+        37632,
+        14995,
+        22532,
+        39.8464,
+        1.5026
+      ]
+    ],
+    "by_region": [
+      [
+        "Canada",
+        291,
+        153,
+        251,
+        52.5773,
+        1.6405
+      ],
+      [
+        "Caribbean",
+        2675,
+        1487,
+        2409,
+        55.5888,
+        1.62
+      ],
+      [
+        "Central Africa",
+        533,
+        320,
+        515,
+        60.0375,
+        1.6094
+      ],
+      [
+        "Central America",
+        9001,
+        5156,
+        8312,
+        57.2825,
+        1.6121
+      ],
+      [
+        "Central Asia",
+        180,
+        102,
+        177,
+        56.6667,
+        1.7353
+      ],
+      [
+        "East Africa",
+        589,
+        348,
+        553,
+        59.0832,
+        1.5891
+      ],
+      [
+        "East of USA",
+        2219,
+        1276,
+        2054,
+        57.5034,
+        1.6097
+      ],
+      [
+        "Eastern Asia",
+        3171,
+        1818,
+        2970,
+        57.3321,
+        1.6337
+      ],
+      [
+        "Eastern Europe",
+        1246,
+        723,
+        1181,
+        58.0257,
+        1.6335
+      ],
+      [
+        "North Africa",
+        1013,
+        578,
+        927,
+        57.0582,
+        1.6038
+      ],
+      [
+        "Northern Europe",
+        3564,
+        1996,
+        3247,
+        56.0045,
+        1.6268
+      ],
+      [
+        "Oceania",
+        4175,
+        2382,
+        3834,
+        57.0539,
+        1.6096
+      ],
+      [
+        "South America",
+        4738,
+        2696,
+        4363,
+        56.9016,
+        1.6183
+      ],
+      [
+        "South Asia",
+        3219,
+        1865,
+        3051,
+        57.9372,
+        1.6359
+      ],
+      [
+        "South of  USA",
+        1280,
+        753,
+        1246,
+        58.8281,
+        1.6547
+      ],
+      [
+        "Southeast Asia",
+        4173,
+        2421,
+        3930,
+        58.0158,
+        1.6233
+      ],
+      [
+        "Southern Africa",
+        380,
+        214,
+        327,
+        56.3158,
+        1.528
+      ],
+      [
+        "Southern Europe",
+        3390,
+        1895,
+        3012,
+        55.8997,
+        1.5894
+      ],
+      [
+        "US Center",
+        1852,
+        1071,
+        1690,
+        57.8294,
+        1.578
+      ],
+      [
+        "West Africa",
+        1174,
+        626,
+        1022,
+        53.322,
+        1.6326
+      ],
+      [
+        "West Asia",
+        1935,
+        1132,
+        1809,
+        58.5013,
+        1.5981
+      ],
+      [
+        "West of USA",
+        2536,
+        1451,
+        2357,
+        57.2161,
+        1.6244
+      ],
+      [
+        "Western Europe",
+        9563,
+        5585,
+        9093,
+        58.4022,
+        1.6281
+      ]
+    ],
+    "monthly_coverage": [
+      [
+        "2015-01",
+        1787,
+        5322,
+        "LATAM"
+      ],
+      [
+        "2015-02",
+        1585,
+        4729,
+        "LATAM"
+      ],
+      [
+        "2015-03",
+        1781,
+        5362,
+        "LATAM"
+      ],
+      [
+        "2015-04",
+        1710,
+        5126,
+        "LATAM"
+      ],
+      [
+        "2015-05",
+        1776,
+        5357,
+        "LATAM,Europe"
+      ],
+      [
+        "2015-06",
+        1725,
+        5134,
+        "Europe"
+      ],
+      [
+        "2015-07",
+        1763,
+        5299,
+        "Europe"
+      ],
+      [
+        "2015-08",
+        1762,
+        5273,
+        "Europe"
+      ],
+      [
+        "2015-09",
+        1706,
+        5140,
+        "Europe"
+      ],
+      [
+        "2015-10",
+        1775,
+        5302,
+        "Europe,Pacific Asia"
+      ],
+      [
+        "2015-11",
+        1729,
+        5235,
+        "Pacific Asia"
+      ],
+      [
+        "2015-12",
+        1805,
+        5371,
+        "Pacific Asia"
+      ],
+      [
+        "2016-01",
+        1772,
+        5317,
+        "Pacific Asia"
+      ],
+      [
+        "2016-02",
+        1650,
+        4894,
+        "Pacific Asia"
+      ],
+      [
+        "2016-03",
+        1764,
+        5210,
+        "Pacific Asia"
+      ],
+      [
+        "2016-04",
+        1706,
+        5097,
+        "Pacific Asia,USCA"
+      ],
+      [
+        "2016-05",
+        1763,
+        5302,
+        "USCA"
+      ],
+      [
+        "2016-06",
+        1690,
+        5054,
+        "USCA"
+      ],
+      [
+        "2016-07",
+        1758,
+        5305,
+        "USCA"
+      ],
+      [
+        "2016-08",
+        1766,
+        5334,
+        "USCA,Africa,Europe,Pacific Asia"
+      ],
+      [
+        "2016-09",
+        1730,
+        5160,
+        "Africa,Pacific Asia,Europe,USCA"
+      ],
+      [
+        "2016-10",
+        1776,
+        5398,
+        "Pacific Asia,Africa,Europe,USCA"
+      ],
+      [
+        "2016-11",
+        1721,
+        5210,
+        "Africa,Europe,Pacific Asia,USCA"
+      ],
+      [
+        "2016-12",
+        1763,
+        5269,
+        "Pacific Asia,USCA,Europe,Africa"
+      ],
+      [
+        "2017-01",
+        1745,
+        5217,
+        "Europe,Pacific Asia,Africa,USCA,LATAM"
+      ],
+      [
+        "2017-02",
+        1614,
+        4906,
+        "LATAM"
+      ],
+      [
+        "2017-03",
+        1782,
+        5347,
+        "LATAM"
+      ],
+      [
+        "2017-04",
+        1739,
+        5212,
+        "LATAM"
+      ],
+      [
+        "2017-05",
+        1763,
+        5317,
+        "LATAM"
+      ],
+      [
+        "2017-06",
+        1676,
+        4951,
+        "LATAM,Europe"
+      ],
+      [
+        "2017-07",
+        1776,
+        5318,
+        "Europe"
+      ],
+      [
+        "2017-08",
+        1768,
+        5305,
+        "Europe"
+      ],
+      [
+        "2017-09",
+        1723,
+        5189,
+        "Europe"
+      ],
+      [
+        "2017-10",
+        2101,
+        2255,
+        "Europe"
+      ],
+      [
+        "2017-11",
+        2055,
+        2055,
+        "Europe,Pacific Asia"
+      ],
+      [
+        "2017-12",
+        2124,
+        2124,
+        "Pacific Asia"
+      ],
+      [
+        "2018-01",
+        2123,
+        2123,
+        "Pacific Asia"
+      ]
+    ]
+  }
+}
